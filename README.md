@@ -1,6 +1,6 @@
 # Awesome Browser Games
 
-50 browser games grouped by genre. Each link takes you to a game page. Entries marked **SEVOKE** are playable on the maintainer’s site.
+51 browser games grouped by genre. Each link takes you to a game page. Entries marked **SEVOKE** are playable on the maintainer’s site.
 
 ## Pick a game
 
@@ -8,7 +8,7 @@
 - [Geography](#geography) (5)
 - [Party games](#party-games) (4)
 - [Words and typing](#words-and-typing) (5)
-- [Adventure and management](#adventure-and-management) (5)
+- [Adventure and management](#adventure-and-management) (6)
 - [Board and card games](#board-and-card-games) (6)
 - [Matching and sorting](#matching-and-sorting) (4)
 - [Creative sandboxes](#creative-sandboxes) (2)
@@ -55,6 +55,7 @@
 - **[Kittens Game](https://kittensgame.com/web/)** — Balance food, jobs and research as your village of cats grows.
 - **[Universal Paperclips](https://www.decisionproblem.com/paperclips/index2.html)** — Tune prices and automate production as a paperclip factory scales up.
 - **[Lemon Lot: Car Flip Tycoon](https://sevoke.com/games/gamemonetize-lemon-lot-car-flip-tycoon-b00ce1f7)** · SEVOKE — Buy and resell used cars to grow a small dealership.
+- **[Purr Pier](https://purrpier.com/)** — Fish beside other cats and decide which catches to sell or cook. Play as a guest on mobile or desktop in a shared world without private rooms.
 
 ## Board and card games
 
