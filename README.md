@@ -47,6 +47,7 @@
 - **[Waffle](https://wafflegame.net/daily)** — Swap letters to complete six interlocking words in as few moves as possible.
 - **[Semantle](https://semantle.com/)** — Follow meaning-based similarity scores to uncover a secret word.
 - **[Minute Cryptic](https://www.minutecryptic.com/)** — Untangle the definition and wordplay in a single daily crossword clue.
+- **[TrioNine](https://trionine.day/)** — Sort nine words into three connected groups of three in a free daily puzzle.
 
 ## Adventure and management
 
