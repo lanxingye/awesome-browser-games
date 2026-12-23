@@ -105,6 +105,7 @@
 - [itch.io HTML5 games](https://itch.io/games/html5) — Explore independent games by tag, including short experiments from game jams.
 - [Poki](https://poki.com/) — Browse visual game tiles and categories such as two-player games.
 - [CrazyGames](https://www.crazygames.com/) — Explore multiplayer games and 3D driving games.
+- [PlayFind](https://findasmallgametoplay.com/) — Browse hand-picked small browser games by category, including puzzles, relaxing games, mouse-only games and touch-friendly games. No download or sign-up.
 
 The maintainer also runs SEVOKE Games. Some games show ads, require an account or offer in-game purchases.
 
