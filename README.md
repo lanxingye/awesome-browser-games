@@ -1,13 +1,13 @@
 # Awesome Browser Games
 
-50 browser games grouped by genre. Each link takes you to a game page. Entries marked **SEVOKE** are playable on the maintainer’s site.
+51 browser games grouped by genre. Each link takes you to a game page. Entries marked **SEVOKE** are playable on the maintainer’s site.
 
 ## Pick a game
 
 - [Logic puzzles](#logic-puzzles) (6)
 - [Geography](#geography) (5)
 - [Party games](#party-games) (4)
-- [Words and typing](#words-and-typing) (5)
+- [Words and typing](#words-and-typing) (6)
 - [Adventure and management](#adventure-and-management) (5)
 - [Board and card games](#board-and-card-games) (6)
 - [Matching and sorting](#matching-and-sorting) (4)
@@ -47,6 +47,7 @@
 - **[Waffle](https://wafflegame.net/daily)** — Swap letters to complete six interlocking words in as few moves as possible.
 - **[Semantle](https://semantle.com/)** — Follow meaning-based similarity scores to uncover a secret word.
 - **[Minute Cryptic](https://www.minutecryptic.com/)** — Untangle the definition and wordplay in a single daily crossword clue.
+- **[WordJump](https://wordjump.fun/)** — Change one letter at a time to climb from a start word to a target word in a free daily word ladder. Free in the browser, no account needed.
 
 ## Adventure and management
 
