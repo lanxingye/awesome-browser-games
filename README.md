@@ -64,6 +64,7 @@
 - **[Online Go Server](https://online-go.com/)** — Surround territory and cut off opposing stones in a game of Go.
 - **[Spades](https://cardgames.io/spades/)** — Bid on how many tricks your partnership can take with spades as trump.
 - **[FreeCell](https://cardgames.io/freecell/)** — Use four temporary spaces to uncover buried cards and build up each suit.
+- **[Card Evolution Game](https://cardevolutiongame.com/)** — Open cosmic holographic packs, evolve 122 original species across 10 stages, and build 6→18-slot synergies with no real-money packs (guides public; free account required to play).
 
 ## Matching and sorting
 
