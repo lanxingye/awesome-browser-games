@@ -64,6 +64,7 @@
 - **[Online Go Server](https://online-go.com/)** — Surround territory and cut off opposing stones in a game of Go.
 - **[Spades](https://cardgames.io/spades/)** — Bid on how many tricks your partnership can take with spades as trump.
 - **[FreeCell](https://cardgames.io/freecell/)** — Use four temporary spaces to uncover buried cards and build up each suit.
+- **[PokerEFX Play](https://pokerefx.com/en/jugar/)** — Play Texas Hold’em with play chips in a private room shared by link, and fill empty seats with bots.
 
 ## Matching and sorting
 
