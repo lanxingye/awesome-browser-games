@@ -71,6 +71,7 @@
 - **[Liquid Sort Loop Puzzle](https://sevoke.com/games/gamemonetize-liquid-sort-loop-puzzle-a1a6eb6d)** · SEVOKE — Separate colors into bottles as they travel around a conveyor loop.
 - **[TETR.IO](https://tetr.io/)** — Stack falling pieces to clear rows in solo challenges or competitive matches.
 - **[2048](https://play2048.co/)** — Slide the whole board to merge equal numbers into larger tiles.
+- **[ORBIDRAFT](https://treemiddle.github.io/orbidraft/)** — Drop and merge physics orbs in a jar while drafting stackable roguelike relics and playing a 40-drop daily showdown.
 
 ## Creative sandboxes
 
