@@ -1,6 +1,6 @@
 # Awesome Browser Games
 
-50 browser games grouped by genre. Each link takes you to a game page. Entries marked **SEVOKE** are playable on the maintainer’s site.
+51 browser games grouped by genre. Each link takes you to a game page. Entries marked **SEVOKE** are playable on the maintainer’s site.
 
 ## Pick a game
 
@@ -13,7 +13,7 @@
 - [Matching and sorting](#matching-and-sorting) (4)
 - [Creative sandboxes](#creative-sandboxes) (2)
 - [Driving and racing](#driving-and-racing) (3)
-- [Platformers and sports](#platformers-and-sports) (5)
+- [Platformers and sports](#platformers-and-sports) (6)
 - [Multiplayer arenas](#multiplayer-arenas) (5)
 
 ## Logic puzzles
@@ -90,6 +90,7 @@
 - **[Fireboy and Watergirl in the Forest Temple](https://www.coolmathgames.com/0-fireboy-and-water-girl-in-the-forest-temple)** — Coordinate two characters on one keyboard to operate switches and reach both exits.
 - **[QWOP](https://www.foddy.net/Athletics.html)** — Control a sprinter’s thighs and calves separately with four keys.
 - **[HaxBall](https://www.haxball.com/)** — Pass and shoot in a multiplayer blend of soccer and air hockey.
+- **[Bucketle](https://bucketle.com/)** — Play 7 daily NBA puzzles resetting at midnight ET (3×3 grid, connections, player guesser, surname Wordle, and jumpshot silhouettes) plus unlimited basketball simulators. Free in desktop and mobile browsers, no account required.
 
 ## Multiplayer arenas
 
